@@ -1,4 +1,4 @@
-Shine API's
+Shine API's (Version 2.0)
 ===========
 
 1. Authentication
