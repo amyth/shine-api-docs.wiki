@@ -38,5 +38,5 @@ You'll then need to use the provided Api key and secret to get an `access_token`
 
 ###### QUICK NOTES ######
 
-1. *It's always a good practice to register a new client, if you've released a new version of your client app to get a new client API key and client API Secret.*
-2. *The `access_token` that you receive **will expire after 7 days** starting from the time you receive it. Make sure to refresh the token*
+1. _It's always a good practice to register a new client, if you've released a new version of your client app to get a new client API key and client API Secret._
+2. _The `access_token` that you receive **will expire after 7 days** starting from the time you receive it. Make sure to refresh the token_
