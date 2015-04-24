@@ -48,7 +48,7 @@ User Authentication makes sure and authorizes that requests coming in are from o
 You'll need to send the user's `email` and `password` to get an `access_token`.
  This access_token then should be sent with every request you make in the `User-Access-Token` header in order to successfully get the API response for requests that need a user to be authenticated.
  
- ###### REQUEST
+###### REQUEST
 |||
 |---|------|
 |**URL**|`https://mapi.shine.com/api/user/access/`|
