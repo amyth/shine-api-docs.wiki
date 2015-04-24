@@ -1,7 +1,7 @@
 Shine API's (Version 2.0)
 ===========
 
-1. Authentication
+1. [Authentication](#authentication)
   - [Client Authentication](#client-authentication)
   - [User Authentication](#user-authentication)
 
