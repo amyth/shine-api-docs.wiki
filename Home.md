@@ -31,10 +31,8 @@ You'll then need to use the provided Api key and secret to get an `access_token`
 ```
 {
     "status": "SUCCESS",
-    "description": {
-        "access_token": "wPGnEy9k0LUQbQJQ2tFSoNmBWjuBljutPSTrrV7zQv0::36vQ5rNfHD0VQS0wOskc8J97HzZFnAHex5FDVwbrafI::Nx4O2KqaWTxVohB44YaWz3HjFChtNf2kM7kYvel5y3k",
-        "expires_on": "2015-04-24T08:37:19.165Z"
-    }
+    "access_token": "NRhrESAPx2zIJWUPH/TwRA4ZBWt6Qvjkk7P+on1FVnWZr1IzacAcOj0cQWmAFSjAdYv+5K1aaNh0mWvvgsBs0IJaGwGNmZ1xpR5aDDlwj+sGdPlRXtc7oAjfUQv0dNHnpwWRF7nNG3oPt/8IeRFi76Mdgr72vLqqLHsE95pDlcM=",
+    "expires_on": "2015-05-01 17:24:40"
 }
 ```
 
