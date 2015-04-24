@@ -40,3 +40,34 @@ You'll then need to use the provided Api key and secret to get an `access_token`
 
 1. _It's always a good practice to register a new client, if you've released a new version of your client app to get a new client API key and client API Secret._
 2. _The `access_token` that you receive **will expire after 7 days** starting from the time you receive it. Make sure to refresh the token_
+
+
+#### User Authentication ####
+User Authentication makes sure and authorizes that requests coming in are from one of the valid shine users. In order to Use user authentication you'll need to get an access token for your user by having him provide his `email` and `password`. 
+
+You'll need to send the user's `email` and `password` to get an `access_token`.
+ This access_token then should be sent with every request you make in the `User-Access-Token` header in order to successfully get the API response for requests that need a user to be authenticated.
+ 
+ ###### REQUEST
+|||
+|---|------|
+|**URL**|`https://mapi.shine.com/api/user/access/`|
+|**REQUEST METHOD**|This api only allows a `POST` request to be made|
+|**PARAMETERS**|`email`(value should be user's email address), `password`(value should be user's password)|
+|**HEADERS**|`Client-Access-Token` (value should be a valid client access_token)|
+
+---------
+
+###### SAMPLE RESPONSE
+
+```
+{
+    "status": "SUCCESS",
+    "access_token": "C1yUOi4Ce3zhyy9YfyAIxCb5C9ReLOAH8eIvF2sOCI0OoGeTecAGXyiUJIBUmz03zLQKVs0TVCgxTBp64NBB4g==",
+    "expires_on": "2015-04-25 18:36:52"
+}
+```
+
+###### QUICK NOTES ######
+
+1. _The user `access_token` that you receive **will expire after 24 hours** starting from the time you receive it. Make sure to refresh the token_
